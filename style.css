@@ -1,0 +1,493 @@
+:root {
+  --paper: #EFE8DA;
+  --paper-deep: #E4DCC8;
+  --ink: #1C2321;
+  --ink-soft: #4A4D46;
+  --line: rgba(28, 35, 33, 0.18);
+
+  --ghats: #3F5443;
+  --ghats-soft: #E4EAE1;
+  --beach: #2C6E7F;
+  --beach-soft: #E1EDEE;
+  --rajasthan: #8C2F39;
+  --rajasthan-gold: #C08A3E;
+  --rajasthan-soft: #F1E5DD;
+
+  --radius: 2px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: 'Work Sans', sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, .display-serif {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.stamp-label {
+  font-family: 'Space Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+}
+
+a { color: var(--ink); }
+a:hover { color: var(--ink-soft); }
+
+.navbar-souvenir {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 0 rgba(28, 35, 33, 0.06);
+  padding-top: 1.1rem;
+  padding-bottom: 1.1rem;
+}
+
+.navbar-brand.souvenir-brand {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.01em;
+  color: var(--ink) !important;
+}
+
+.navbar-brand.souvenir-brand::after {
+  content: '™';
+  font-size: 0.6rem;
+  vertical-align: super;
+  margin-left: 2px;
+  opacity: 0.5;
+}
+
+.navbar-souvenir .nav-link {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink) !important;
+  margin-left: 1.2rem;
+  padding-top: 0.5rem;
+}
+
+.navbar-souvenir .nav-link:hover { opacity: 0.6; }
+
+.btn-souvenir {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 0.55rem 1.4rem;
+  color: var(--ink);
+  background: transparent;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-souvenir:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.btn-souvenir-filled {
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-souvenir-filled:hover {
+  background: var(--ink-soft);
+  color: var(--paper);
+}
+
+.hero-souvenir {
+  padding: 5.5rem 0 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-eyebrow {
+  font-family: 'Space Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  display: inline-block;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed var(--line);
+  margin-bottom: 1.5rem;
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 5.5vw, 4.6rem);
+  line-height: 1.02;
+  margin-bottom: 1.4rem;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.hero-sub {
+  font-size: 1.15rem;
+  max-width: 480px;
+  color: var(--ink-soft);
+  margin-bottom: 2rem;
+}
+
+.postmark {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.postmark::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px dashed var(--ink);
+  border-radius: 50%;
+}
+
+.postmark-text {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+}
+.perforated {
+  height: 24px;
+  background-image: radial-gradient(circle, var(--paper) 4.5px, transparent 4.6px);
+  background-size: 22px 22px;
+  background-position: center;
+  background-color: var(--line);
+  position: relative;
+}
+
+.perforated-thin {
+  height: 1px;
+  border-top: 1px dashed var(--line);
+  margin: 0;
+}
+
+.destination-section {
+  padding: 5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.destination-section:last-of-type { border-bottom: none; }
+
+.dest-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1.2rem;
+}
+
+.dest-tag .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.theme-ghats .dest-tag { background: var(--ghats-soft); color: var(--ghats); }
+.theme-ghats .dest-tag .dot { background: var(--ghats); }
+.theme-ghats .accent { color: var(--ghats); }
+.theme-ghats .btn-dest { border-color: var(--ghats); color: var(--ghats); }
+.theme-ghats .btn-dest:hover { background: var(--ghats); color: #fff; }
+.theme-ghats .postcard-frame { border-color: var(--ghats); }
+
+.theme-beach .dest-tag { background: var(--beach-soft); color: var(--beach); }
+.theme-beach .dest-tag .dot { background: var(--beach); }
+.theme-beach .accent { color: var(--beach); }
+.theme-beach .btn-dest { border-color: var(--beach); color: var(--beach); }
+.theme-beach .btn-dest:hover { background: var(--beach); color: #fff; }
+.theme-beach .postcard-frame { border-color: var(--beach); }
+
+/* Rajasthan theme (as used on About page cards — light background) */
+.theme-raj .dest-tag { background: var(--rajasthan-soft); color: var(--rajasthan); }
+.theme-raj .dest-tag .dot { background: var(--rajasthan-gold); }
+.theme-raj .accent { color: var(--rajasthan); }
+.theme-raj .btn-dest { border-color: var(--rajasthan); color: var(--rajasthan); }
+.theme-raj .btn-dest:hover { background: var(--rajasthan); color: #fff; }
+.theme-raj .postcard-frame { border-color: var(--rajasthan); }
+
+/* ============ FULL-BLEED DESTINATION BANDS (Home page) ============
+   Overrides the light "card" theme colors above, specifically inside
+   .destination-section, so each destination becomes a full-width
+   colored band with white text and a matching image frame. */
+
+.destination-section.theme-ghats { background-color: var(--ghats); }
+.destination-section.theme-beach { background-color: var(--beach); }
+.destination-section.theme-raj { background-color: var(--rajasthan); }
+
+.destination-section.theme-ghats .dest-tag,
+.destination-section.theme-beach .dest-tag,
+.destination-section.theme-raj .dest-tag {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.destination-section.theme-ghats .dest-tag .dot,
+.destination-section.theme-beach .dest-tag .dot,
+.destination-section.theme-raj .dest-tag .dot { background: #fff; }
+
+.destination-section .dest-heading { color: #fff; }
+
+.destination-section .dest-copy { color: rgba(255, 255, 255, 0.85); }
+
+.destination-section .btn-dest {
+  border-color: #fff;
+  color: #fff;
+}
+.destination-section .btn-dest:hover {
+  background: #fff;
+  color: var(--ink);
+}
+
+.destination-section .postcard-frame {
+  border-color: rgba(255, 255, 255, 0.85);
+  background: transparent;
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  padding: 4px;
+}
+
+.destination-section .row.g-3 {
+  justify-content: center;
+}
+
+.destination-section .img-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+/* Uniform portrait image cards — auto-crops any photo size neatly */
+.postcard-frame.uniform {
+  aspect-ratio: 4 / 5;
+}
+
+.postcard-frame.uniform img,
+.postcard-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.dest-heading {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  margin-bottom: 1rem;
+}
+
+.dest-copy {
+  color: var(--ink-soft);
+  max-width: 520px;
+  margin-bottom: 1.8rem;
+}
+
+/* Postcard-framed images */
+.postcard-frame {
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 6px;
+  background: var(--paper);
+  height: 100%;
+}
+
+.postcard-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.postcard-frame.tall { aspect-ratio: 3/4; }
+.postcard-frame.wide { aspect-ratio: 4/3; }
+
+.stamp-corner {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.6rem;
+  text-align: center;
+  line-height: 1;
+  transform: rotate(8deg);
+}
+
+.img-wrap { position: relative; }
+
+/* ============ CARDS (About / general use) ============ */
+.card-souvenir {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 2rem;
+  height: 100%;
+}
+
+.ticket-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 3rem 0;
+  color: var(--ink-soft);
+}
+.ticket-divider .line { flex: 1; border-top: 1px dashed var(--line); }
+.ticket-divider .label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ============ FOOTER ============ */
+.footer-souvenir {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 3.5rem 0 2rem;
+}
+
+.footer-souvenir a { color: var(--paper); opacity: 0.75; }
+.footer-souvenir a:hover { opacity: 1; }
+
+.footer-brand {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+.footer-souvenir hr {
+  border-color: rgba(239,232,218,0.15);
+  margin: 2rem 0 1.5rem;
+}
+
+.footer-fine {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  opacity: 0.55;
+}
+
+/* ============ FORMS ============ */
+.form-souvenir label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+  color: var(--ink-soft);
+}
+
+.form-souvenir .form-control,
+.form-souvenir .form-select {
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.9rem;
+  color: var(--ink);
+}
+
+.form-souvenir .form-control:focus,
+.form-souvenir .form-select:focus {
+  box-shadow: none;
+  border-color: var(--ink);
+  outline: 2px solid var(--ink-soft);
+  outline-offset: 1px;
+}
+
+/* ============ ACCORDION (contact FAQ) ============ */
+.accordion-souvenir .accordion-item {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.accordion-souvenir .accordion-button {
+  background: transparent;
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--ink);
+  padding: 1.2rem 0;
+  box-shadow: none;
+}
+
+.accordion-souvenir .accordion-button:not(.collapsed) {
+  color: var(--ink);
+  background: transparent;
+}
+
+.accordion-souvenir .accordion-button::after {
+  filter: none;
+}
+
+.accordion-souvenir .accordion-body {
+  color: var(--ink-soft);
+  padding: 0 0 1.5rem;
+}
+
+/* ============ MISC ============ */
+.section-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+}
+
+.pill-outline {
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  display: inline-block;
+}
+
+@media (max-width: 767px) {
+  .hero-souvenir { padding: 3.5rem 0 2.5rem; text-align: center; }
+  .postmark { margin: 0 auto 1.5rem; }
+  .destination-section { padding: 3.5rem 0; }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
